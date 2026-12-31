@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://clchrf.github.io/ntnu-trans-hub/sitemap.xml
+Sitemap: https://clchrf.com/ntnu-trans-hub/sitemap.xml
